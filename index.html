@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eisdev | Developer Portfolio</title>
+
+<style>
+:root{
+    --bg:#0a0f1c;
+    --card:#111827;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
+    --accent:#3b82f6;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:16px 32px;
+    background:rgba(10,15,28,0.8);
+    backdrop-filter:blur(12px);
+    position:sticky;
+    top:0;
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+nav a{
+    color:var(--muted);
+    margin-left:16px;
+    text-decoration:none;
+    font-size:14px;
+}
+
+nav a:hover{color:white;}
+
+/* HERO IMAGE */
+.hero{
+    height:70vh;
+    background:url("https://images.unsplash.com/photo-1498050108023-c5249f4df085") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(10,15,28,0.75);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-size:4rem;
+    background:linear-gradient(90deg,#60a5fa,#a78bfa);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    color:var(--muted);
+    margin-top:10px;
+}
+
+/* SECTIONS */
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* CARD */
+.card{
+    background:rgba(17,24,39,0.7);
+    border:1px solid rgba(255,255,255,0.06);
+    border-radius:14px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:var(--accent);
+}
+
+.card img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:16px;
+}
+
+p{color:var(--muted);font-size:14px;line-height:1.5;}
+
+/* CONTACT */
+.contact{
+    background:rgba(17,24,39,0.6);
+    padding:30px;
+    border-radius:14px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,0.05);
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#6b7280;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <b>eisdev</b>
+    <div>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>eisdev</h1>
+        <p>LuaU Developer • Cyber Security • AI Systems</p>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About</h2>
+    <p>
+        I am a developer focused on LuaU scripting, cybersecurity, and AI systems.
+        I build secure and optimized software with a strong engineering mindset.
+    </p>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <h2>Experience</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+            <div class="card-content">
+                <h3>Dorset County</h3>
+                <p>A Roblox experience developed using LuaU. I contributed to core gameplay systems, scripting, and performance optimization. The project has reached <b>10+ million visits</b> on the Roblox platform.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+            <div class="card-content">
+                <h3>Ei's Coding Class</h3>
+                <p>Developer learning platform focused on programming & cybersecurity.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c">
+            <div class="card-content">
+                <h3>SecuReconAI</h3>
+                <p>AI-powered attack surface mapping and security analysis system.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="contact">
+        <h2>Contact</h2>
+        <p>Discord: <b>eisdev</b></p>
+    </div>
+</section>
+
+<footer>
+    © 2026 eisdev — Built with modern engineering standards
+</footer>
+
+</body>
+</html>
